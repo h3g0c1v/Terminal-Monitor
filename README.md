@@ -23,6 +23,12 @@ sudo mkdir -p "/opt/terminal-monitor/logs/<USERNAME>"
 >
 > <img width="425" height="115" alt="image" src="https://github.com/user-attachments/assets/f0ee26fe-948e-48d6-acef-7ef3939bfad0" />
 
+Download the module from the GitHub repository and place it in the `/opt/terminal-monitor/` directory.
+
+```bash
+cd /opt/terminal-monitor/
+wget https://github.com/h3g0c1v/Terminal-Monitor-ZSH/blob/main/terminal-monitor.zsh
+```
 
 The script automatically stores logs in individual files for each user. However, if the corresponding user directory does not exist, the script will not record any logs for that user. Each user must be the owner of their respective log directory, and their corresponding group must be assigned as the owning group. Assuming the users are kali and root, the following commands must be executed.
 
